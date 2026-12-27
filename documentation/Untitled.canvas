@@ -1,0 +1,30 @@
+{
+	"nodes":[
+		{"id":"98ad33f23612c89c","type":"group","x":200,"y":-110,"width":714,"height":300,"label":"Untitled group"},
+		{"id":"0c496c3e297b0469","type":"group","x":-200,"y":-220,"width":290,"height":520,"label":"Untitled group"},
+		{"id":"f301df7bb79cb637","type":"text","text":"platform infrastructure","x":-180,"y":-60,"width":250,"height":60},
+		{"id":"751a097d51b121af","type":"text","text":"platform api\n","x":-180,"y":-200,"width":250,"height":60},
+		{"id":"0345fc1a3aa665c6","type":"text","text":"platform application\n","x":-180,"y":80,"width":250,"height":60},
+		{"id":"248716bc1b70b815","type":"text","text":"platform domain\n","x":-180,"y":220,"width":250,"height":60},
+		{"id":"29732925bfdb71cf","type":"text","text":"Redis","x":644,"y":110,"width":250,"height":60},
+		{"id":"bc4608d2fd46f0d7","type":"text","text":"Database","x":644,"y":0,"width":250,"height":60},
+		{"id":"a94aae458e3093d5","type":"text","text":"Kafka","x":644,"y":-90,"width":250,"height":60},
+		{"id":"12aa41c1e5ebf623","type":"text","text":"Infrastructure Module","x":220,"y":0,"width":250,"height":60},
+		{"id":"fa3594ea475301be","type":"text","text":"**INFRASTRUCTURE**","x":250,"y":300,"width":190,"height":140},
+		{"id":"a1d6ce0d8dea1d52","x":-55,"y":610,"width":180,"height":140,"type":"text","text":"**API**"},
+		{"id":"1a24b4d8f3dd22ef","type":"text","text":"**APPLICATION**","x":250,"y":900,"width":190,"height":140},
+		{"id":"6dc0471a3c71eea4","type":"text","text":"**DOMAIN**","x":579,"y":610,"width":190,"height":140}
+	],
+	"edges":[
+		{"id":"a6f7e126ec0ab566","fromNode":"0345fc1a3aa665c6","fromSide":"bottom","toNode":"248716bc1b70b815","toSide":"top"},
+		{"id":"fa52808ea865443d","fromNode":"f301df7bb79cb637","fromSide":"bottom","toNode":"0345fc1a3aa665c6","toSide":"top"},
+		{"id":"80be00b867b0de27","fromNode":"751a097d51b121af","fromSide":"bottom","toNode":"f301df7bb79cb637","toSide":"top"},
+		{"id":"d7ce3cf7115bda81","fromNode":"12aa41c1e5ebf623","fromSide":"right","toNode":"a94aae458e3093d5","toSide":"left"},
+		{"id":"e11c700203431f18","fromNode":"12aa41c1e5ebf623","fromSide":"right","toNode":"bc4608d2fd46f0d7","toSide":"left"},
+		{"id":"5169a3f51f38fc01","fromNode":"12aa41c1e5ebf623","fromSide":"right","toNode":"29732925bfdb71cf","toSide":"left"},
+		{"id":"6b75c86d4673318f","fromNode":"a1d6ce0d8dea1d52","fromSide":"right","toNode":"fa3594ea475301be","toSide":"bottom"},
+		{"id":"eca4cae020c3d389","fromNode":"fa3594ea475301be","fromSide":"bottom","toNode":"6dc0471a3c71eea4","toSide":"left"},
+		{"id":"601fb90c634beced","fromNode":"6dc0471a3c71eea4","fromSide":"left","toNode":"1a24b4d8f3dd22ef","toSide":"top"},
+		{"id":"0fc6d2c39bedff34","fromNode":"1a24b4d8f3dd22ef","fromSide":"top","toNode":"a1d6ce0d8dea1d52","toSide":"right"}
+	]
+}
